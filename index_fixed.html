@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arsip Digital Tapem</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+  <div class="overlay" id="overlay"></div>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-icon"><img src="bg.png" alt="Logo Tapem" width="48" height="48"></div>
+      <div class="brand-text"><h2>ARSIP TAPEM</h2><span>Digital Archive System</span></div>
+      <button class="close-sidebar" id="closeSidebar" type="button" aria-label="Tutup menu"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="sidebar-label">MENU UTAMA</div>
+    <nav class="navigation">
+      <a href="index.html" class="nav-link active" data-page="dashboard"><i class="fa-solid fa-house"></i><span>Dashboard</span></a>
+      <a href="desa.html" class="nav-link" data-page="desa"><i class="fa-solid fa-folder"></i><span>Arsip Desa</span></a>
+      <a href="dokumen.html" class="nav-link" data-page="dokumen"><i class="fa-solid fa-file-lines"></i><span>Seluruh Dokumen</span></a>
+      <a href="qr.html" class="nav-link" data-page="qr"><i class="fa-solid fa-qrcode"></i><span>QR Code Center</span></a>
+    </nav>
+    <div class="sidebar-label">LAINNYA</div>
+    <nav class="navigation"><a href="pengaturan.html" class="nav-link" data-page="pengaturan"><i class="fa-solid fa-gear"></i><span>Pengaturan</span></a></nav>
+  </aside>
+  <main class="main-content">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu"><i class="fa-solid fa-bars"></i></button>
+        <div class="breadcrumb"><span>Tapem</span><i class="fa-solid fa-chevron-right"></i><strong>Dashboard</strong></div>
+      </div>
+      <div class="top-admin">
+        <div class="top-admin-avatar"><img src="bg.png" alt="Avatar Admin"></div>
+        <div class="top-admin-text"><strong>Kasi Tapem</strong><span>Admin Utama</span></div>
+      </div>
+    </header>
+    <section class="page-container">
+      <div class="welcome-section"><div>
+        <span class="eyebrow"><i class="fa-solid fa-chart-line"></i> OVERVIEW</span>
+        <h1>Dashboard</h1><p>Selamat datang di pusat pengelolaan Arsip Digital Tata Pemerintahan.</p>
+      </div></div>
+      <section class="quick-access-section">
+        <div class="section-heading"><div><h3>Akses Cepat</h3><p>Menu yang sering digunakan</p></div></div>
+        <div class="quick-access-grid">
+          <a href="desa.html" class="quick-card" data-page="desa"><div class="quick-icon icon-blue"><i class="fa-solid fa-map-location-dot"></i></div><div><strong>Arsip Desa</strong><span>7 desa terdaftar</span></div><i class="fa-solid fa-arrow-right quick-arrow"></i></a>
+          <a href="dokumen.html" class="quick-card" data-page="dokumen"><div class="quick-icon icon-blue"><i class="fa-solid fa-folder-open"></i></div><div><strong>Dokumen</strong><span>Kelola seluruh arsip</span></div><i class="fa-solid fa-arrow-right quick-arrow"></i></a>
+          <a href="qr.html" class="quick-card" data-page="qr"><div class="quick-icon icon-purple"><i class="fa-solid fa-qrcode"></i></div><div><strong>QR Code</strong><span>Generator akses arsip</span></div><i class="fa-solid fa-arrow-right quick-arrow"></i></a>
+        </div>
+      </section>
+      <footer class="page-footer">Arsip Digital Tapem &copy; <span id="year"></span></footer>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
