@@ -1,0 +1,347 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Seluruh Dokumen | Arsip Tapem</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- OVERLAY MOBILE -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <img src="bg.png" width="48px" height="48px" alt="Logo Tapem">
+            </div>
+
+            <div class="brand-text">
+                <h2>ARSIP TAPEM</h2>
+                <span>Digital Archive System</span>
+            </div>
+
+            <button class="close-sidebar" id="closeSidebar" type="button">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="sidebar-label">MENU UTAMA</div>
+
+        <nav class="navigation">
+
+            <a href="index.html" class="nav-link" data-page="dashboard">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="desa.html" class="nav-link" data-page="desa">
+                <i class="fa-solid fa-folder"></i>
+                <span>Arsip Desa</span>
+            </a>
+
+            <a href="dokumen.html" class="nav-link active" data-page="dokumen">
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Seluruh Dokumen</span>
+            </a>
+
+            
+
+            <a href="qr.html" class="nav-link" data-page="qr">
+                <i class="fa-solid fa-qrcode"></i>
+                <span>QR Code Center</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-label">LAINNYA</div>
+
+        <nav class="navigation">
+
+          
+
+            <a href="#" class="nav-link" data-page="pengaturan">
+                <i class="fa-solid fa-gear"></i>
+                <span>Pengaturan</span>
+            </a>
+
+        </nav>
+
+        <!-- SIDEBAR FOOTER -->
+     
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <button class="menu-toggle" id="menuToggle" type="button">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="breadcrumb">
+                    <span>Tapem</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                    <strong>Seluruh Dokumen</strong>
+                </div>
+
+            </div>
+
+            <div class="topbar-right">
+
+               
+
+                <div class="top-admin">
+                    <div class="top-admin-avatar">
+                        <img src="bg.png" width="100%" height="100%" alt="Admin">
+                    </div>
+
+                    <div class="top-admin-text">
+                        <strong>Kasi Tapem</strong>
+                        <span>Admin Utama</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="page-container">
+
+            <!-- WELCOME -->
+            <div class="welcome-section">
+
+                <div>
+                    <span class="eyebrow">
+                        <i class="fa-solid fa-file-lines"></i>
+                        PUSAT ARSIP
+                    </span>
+
+                    <h1>Seluruh Dokumen</h1>
+
+                    <p>
+                        Daftar seluruh dokumen arsip dari 7 desa
+                        dalam wilayah Tata Pemerintahan.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- STATISTICS -->
+            <div class="stats-grid">
+
+                <!-- TOTAL DOCUMENTS -->
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon icon-blue">
+                            <i class="fa-solid fa-file-lines"></i>
+                        </div>
+                        <span class="stat-tag">Keseluruhan</span>
+                    </div>
+
+                    <div class="stat-body">
+                        <span>Total Dokumen</span>
+                        <h2 id="allTotal">0</h2>
+                        <p>Seluruh dokumen dari 7 desa</p>
+                    </div>
+
+                </div>
+
+
+                <!-- OLD ARCHIVES -->
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon icon-orange">
+                            <i class="fa-solid fa-box-archive"></i>
+                        </div>
+                        <span class="stat-tag">Arsip</span>
+                    </div>
+
+                    <div class="stat-body">
+                        <span>Arsip Lama</span>
+                        <h2 id="oldTotal">0</h2>
+                        <p>Dokumen arsip lama</p>
+                    </div>
+
+                </div>
+
+
+                <!-- NEW ARCHIVES -->
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon icon-green">
+                            <i class="fa-solid fa-folder-open"></i>
+                        </div>
+                        <span class="stat-tag">Terbaru</span>
+                    </div>
+
+                    <div class="stat-body">
+                        <span>Arsip Terbaru</span>
+                        <h2 id="newTotal">0</h2>
+                        <p>Dokumen arsip terbaru</p>
+                    </div>
+
+                </div>
+
+
+                <!-- VILLAGES -->
+                <div class="stat-card">
+
+                    <div class="stat-top">
+                        <div class="stat-icon icon-purple">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+                        <span class="stat-tag">Wilayah</span>
+                    </div>
+
+                    <div class="stat-body">
+                        <span>Jumlah Desa</span>
+                        <h2 id="villageTotal">7</h2>
+                        <p>Wilayah pengarsipan</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- DOCUMENT PANEL -->
+            <div class="panel document-panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <h3>Daftar Dokumen</h3>
+                        <p id="documentSubtitle">
+                            Memuat seluruh arsip desa...
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- TOOLBAR -->
+                <div class="table-toolbar">
+
+                    <div class="table-search">
+                        <i class="fa-solid fa-search"></i>
+
+                        <input
+                            type="text"
+                            id="searchDocument"
+                            placeholder="Cari nama dokumen, file, atau desa..."
+                        >
+                    </div>
+
+                    <select id="filterVillage">
+                        <option value="">Semua Desa</option>
+                        <option value="mekarwaru">Mekarwaru</option>
+                        <option value="bantarwaru">Bantarwaru</option>
+                        <option value="gantar">Gantar</option>
+                        <option value="mekarjaya">Mekarjaya</option>
+                        <option value="situraja">Situraja</option>
+                        <option value="sanca">Sanca</option>
+                        <option value="baleraja">Baleraja</option>
+                    </select>
+
+                    <select id="filterFolder">
+                        <option value="">Semua Arsip</option>
+                        <option value="lama">Arsip Lama</option>
+                        <option value="terbaru">Arsip Terbaru</option>
+                    </select>
+
+                </div>
+
+
+                <!-- DOCUMENT TABLE -->
+                <div class="table-wrapper">
+
+                    <table id="documentTable">
+
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>Nama Dokumen</th>
+                                <th>Desa</th>
+                                <th>Folder</th>
+                                <th>Jenis File</th>
+                                <th>Tanggal Upload</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="allDocumentsBody">
+                            <!-- Data dari dokumen.js -->
+                        </tbody>
+
+                    </table>
+
+
+                    <!-- EMPTY STATE -->
+                    <div class="empty-state" id="documentEmpty">
+                        <i class="fa-solid fa-folder-open"></i>
+                        <strong>Dokumen tidak ditemukan</strong>
+                        <span>
+                            Belum ada dokumen atau pencarian tidak cocok.
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <!-- TABLE FOOTER -->
+                <div class="panel-footer">
+
+                    <span id="documentCount">
+                        Menampilkan 0 dokumen
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER -->
+            <footer class="page-footer">
+
+                <span>
+                    Arsip Digital Tapem &copy;
+                    <span id="year"></span>
+                </span>
+
+                <span>Prototype V1 · Seluruh Dokumen</span>
+
+            </footer>
+
+        </section>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/app.js"></script>
+    <script src="js/dokumen.js"></script>
+
+</body>
+</html>
+```

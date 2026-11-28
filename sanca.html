@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arsip Desa Sanca | Arsip Digital Tapem</title>
+    <!--css-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-village-id="sanca" data-village-name="Sanca">
+    <!-- header -->
+     <header class="header">
+        <div class="brand">
+            <div class="brand-icon"><img src="bg.png" width="75%" height="80%" ></div>
+
+            <div class="brand-text">
+                <h1>Arsip digital tapem</h1>          
+                <small>Administrasi tata pemerintahan</small>  
+            </div>
+        </div>
+        <a href="../desa.html" class="back-link">
+            Daftar desa
+        </a>
+     </header>
+
+     <!-- main content -->
+      <main class="container">
+        <section class="heading">
+                <div class="heading-content">
+                    <span class="eyebrow">ARSIP DIGITAL/DESA</span>
+                    <h2>Desa Sanca</h2>
+                    <p>
+                        Pusat penyimpanan dokumen administrasi desa sanca,
+                        Kelola seluruh dokumen dalam folder arsip yang terstruktur.
+                    </p>
+                </div>
+                <div class="village-badge">
+                    <span>📁</span>
+                    <span>Sanca</span>
+                </div>
+        </section>
+        <!-- statistik -->
+        <section class="stats">
+                <div class="stat-card">
+                    <span>Total File</span>
+                    <strong id="totalFiles">0</strong>
+                </div>
+                <div class="stat-card">
+                    <span>Arsip lama</span>
+                    <strong id="oldCount">0</strong>
+                </div>
+                <div class="stat-card">
+                    <span>Arsip baru</span>
+                    <strong id="newCount">0</strong>
+                </div>
+        </section>
+        <!-- tampilan folder desa -->
+         <section class="village-view" id="villageView">
+            <div class="section-title">
+                <h3>Folder penyimpanan</h3>
+                <p>pilih folder untuk melihat dokumen</p>
+            </div>
+            <!-- folder -->
+            <div class="folder-grid">
+                <!-- arsip lama-->
+                 <div class="folder-card"
+                 data-action="open-folder"
+                 data-folder="lama"
+                 role="button"
+                 tabindex="0">
+                 <div class="folder-top">
+                    <div class="folder-icon">📁</div>
+                    <span class="folder-count" id="oldFolderBadge">0 File</span>
+                 </div>
+                 <h4>Arsip lama</h4>
+                 <p>Dokumen dan berkas administrasi terdahulu</p>
+                 <span class="folder-open-label">Buka Folder →</span>
+                </div>
+                <!-- arsip terbaru -->
+                 <div class="folder-card"
+                 data-action="open-folder"
+                 data-folder="baru"
+                 role="button"
+                 tabindex="0"
+                 >
+                 <div class="folder-top">
+                    <div class="folder-icon">📁</div>
+                    <span class="folder-count" id="newFolderBadge">0 File</span>
+                 </div>
+                 <h4>Arsip baru</h4>
+                 <p>Dokumen dan berkas administrasi terdahulu</p>
+                 <span class="folder-open-label">Buka Folder →</span>
+                 </div>
+            </div>
+         </section>
+         
+         <!-- tampilan file dalam folder-->
+          <section class="file-view" id="fileView">
+
+            <!-- breadcrumb -->
+             <div class="breadcrumb">
+                <button type="button" id="backToFoldersBtn">
+                    Desa Situraja
+                </button>
+                <span>></span>
+                <strong id="currentFolderName">
+                    Arsip
+                </strong>
+             </div>
+
+             <!--- header folder -->
+             <div class="file-heading">
+                <div>
+                    <h2 id="folderTitle">Arsip</h2>
+                    <p id="folderDescription">Daftar dokumen dalam folder</p>
+                </div>
+                <button type="button" class="btn btn-primary" id="addFileBtn">
+                    + Tambah File
+                </button>
+             </div>
+
+             <!-- search and filter -->
+              <div class="toolbar">
+                <div class="search-box">
+                    <input type="search" id="searchFile" 
+                    placeholder="Cari nama file atau keterangan..."
+                    autocomplete="off">
+                </div>
+                <div class="filter-box">
+                    <select  id="fileFilter">
+                        <option value="all">Semua jenis file</option>
+                        <option value="pdf">PDF</option>
+                        <option value="word">WORD</option>
+                        <option value="excel">Excel</option>
+                        <option value="powerpoint">PPT</option>
+                        <option value="image">GAMBAR</option>
+                        <option value="other">Lainnya</option>
+                    </select>
+                </div>
+              </div>
+              <!-- TOOLBAR AKSI FILE TERPILIH -->
+<div class="bulk-toolbar" id="bulkToolbar">
+
+ 
+
+  <div class="bulk-actions">
+
+    <button
+      type="button"
+      class="btn"
+      id="bulkDownloadBtn"
+      disabled
+    >
+      ⬇ Download Terpilih
+    </button>
+
+    <button
+      type="button"
+      class="btn btn-danger"
+      id="bulkDeleteBtn"
+      disabled
+    >
+      🗑 Hapus Terpilih
+    </button>
+
+  </div>
+
+</div>
+ <!-- =========================
+           TABEL FILE
+      ========================== -->
+      <div class="table-wrap">
+
+        <div class="table-scroll">
+
+          <table>
+
+            <thead>
+              <tr>
+                <th>NAMA FILE</th>
+                <th>JENIS</th>
+                <th>UKURAN</th>
+                <th>TANGGAL UPLOAD</th>
+                <th>AKSI</th>
+              </tr>
+            </thead>
+
+            <tbody id="fileTableBody">
+              <!-- Data file ditampilkan oleh JavaScript -->
+            </tbody>
+
+          </table>
+
+        </div>
+
+
+        <!-- EMPTY FILE -->
+        <div id="emptyFiles" class="empty">
+
+          <div class="empty-icon">📂</div>
+
+          <h3>Folder masih kosong</h3>
+
+          <p>
+            Tambahkan dokumen ke folder ini.
+          </p>
+
+        </div>
+
+      </div>
+
+          </section>
+      </main>
+      <!-- =========================
+       MODAL TAMBAH / EDIT FILE
+  ========================== -->
+  <div class="modal" id="uploadModal">
+
+    <div class="modal-content">
+
+      <div class="modal-header">
+
+        <h3 id="uploadTitle">Tambah File Arsip</h3>
+
+        <button
+          type="button"
+          class="close-btn"
+          id="closeUploadModalBtn"
+          aria-label="Tutup"
+        >
+          ×
+        </button>
+
+      </div>
+
+
+      <form id="uploadForm">
+
+        <input
+          type="hidden"
+          id="editFileId"
+        >
+
+
+        <!-- JUDUL -->
+        <div class="form-group">
+
+          <label for="fileTitle">
+            Nama File / Judul Arsip
+          </label>
+
+          <input
+            type="text"
+            id="fileTitle"
+            required
+            maxlength="200"
+            placeholder="Masukkan judul dokumen"
+          >
+
+        </div>
+
+
+        <!-- KETERANGAN -->
+        <div class="form-group">
+
+          <label for="fileDescription">
+            Keterangan
+          </label>
+
+          <textarea
+            id="fileDescription"
+            rows="3"
+            maxlength="1000"
+            placeholder="Keterangan dokumen (opsional)"
+          ></textarea>
+
+        </div>
+
+
+        <!-- FILE -->
+        <div class="form-group">
+
+          <label for="fileInput">
+            Pilih File
+          </label>
+
+          <input
+            type="file"
+            id="fileInput"
+          >
+
+          <p class="form-note">
+            PDF, Word, Excel, PowerPoint, gambar, TXT, ZIP,
+            dan format lainnya. Maksimal 50 MB per file.
+          </p>
+
+          <p class="form-note" id="editFileNote"></p>
+
+        </div>
+
+  <!-- TOMBOL -->
+        <div class="modal-actions">
+
+          <button
+            type="button"
+            class="btn"
+            id="cancelUploadBtn"
+          >
+            Batal
+          </button>
+
+          <button
+            type="submit"
+            class="btn btn-primary"
+            id="saveFileBtn"
+          >
+            Simpan File
+          </button>
+
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+<!-- =========================
+       MODAL PREVIEW FILE
+  ========================== -->
+  <div class="modal preview-modal" id="previewModal">
+
+    <div class="modal-content">
+
+      <div class="modal-header">
+
+        <h3 id="previewTitle">Preview File</h3>
+
+        <button
+          type="button"
+          class="close-btn"
+          id="closePreviewBtn"
+          aria-label="Tutup preview"
+        >
+          ×
+        </button>
+
+      </div>
+
+
+      <!-- AREA PREVIEW -->
+      <div
+        class="preview-area"
+        id="previewArea"
+      >
+        <!-- Preview PDF, gambar atau teks -->
+      </div>
+
+
+      <!-- DOWNLOAD PREVIEW -->
+      <div class="preview-footer">
+
+        <button
+          type="button"
+          class="btn"
+          id="previewDownloadBtn"
+        >
+          ⬇ Download File
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- =========================
+       TOAST NOTIFICATION
+  ========================== -->
+  <div
+    class="toast"
+    id="toast"
+    role="status"
+    aria-live="polite"
+  ></div>
+
+
+      <script src="../desa.js"></script>
+</body>
+</html>

@@ -1,0 +1,761 @@
+
+/* =========================================
+   FIX HEADER & SIDEBAR - RIWAYAT
+   Override style.css global
+========================================= */
+
+/* ---------- SIDEBAR HEADER ---------- */
+
+#sidebar .sidebar-header {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    width: 100% !important;
+    height: auto !important;
+    min-height: 76px !important;
+
+    padding: 12px 14px !important;
+    gap: 10px !important;
+
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+}
+
+/* BRAND WRAPPER */
+
+#sidebar .brand {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    flex: 1 1 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+
+    gap: 10px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: hidden !important;
+}
+
+/* LOGO */
+
+#sidebar .brand img {
+    display: block !important;
+
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px !important;
+    max-width: 40px !important;
+
+    object-fit: contain !important;
+    object-position: center !important;
+
+    flex: 0 0 40px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* BRAND TEXT */
+
+#sidebar .brand-text {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: hidden !important;
+}
+
+#sidebar .brand-text h3 {
+    display: block !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+}
+
+#sidebar .brand-text span {
+    display: block !important;
+
+    margin: 2px 0 0 !important;
+    padding: 0 !important;
+
+    font-size: 10px !important;
+    line-height: 1.4 !important;
+
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+}
+
+/* CLOSE BUTTON */
+
+#sidebar .close-sidebar {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 32px !important;
+    height: 32px !important;
+    min-width: 32px !important;
+
+    flex: 0 0 32px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border-radius: 8px !important;
+    cursor: pointer;
+}
+
+/* ---------- SIDEBAR MENU ---------- */
+
+#sidebar .sidebar-menu {
+    width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+#sidebar .menu-label {
+    padding-left: 16px;
+    padding-right: 12px;
+}
+
+#sidebar .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: calc(100% - 20px);
+    min-width: 0;
+
+    margin: 4px 10px;
+    padding: 12px 14px;
+
+    box-sizing: border-box;
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+#sidebar .nav-link i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 20px;
+    min-width: 20px;
+
+    flex-shrink: 0;
+}
+
+#sidebar .nav-link span {
+    flex: 1;
+    min-width: 0;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ---------- SIDEBAR FOOTER ADMIN ---------- */
+
+#sidebar .sidebar-footer {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+#sidebar .sidebar-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+#sidebar .sidebar-user img {
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+    max-width: 36px !important;
+
+    flex: 0 0 36px !important;
+
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+#sidebar .sidebar-user > div {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+#sidebar .sidebar-user strong,
+#sidebar .sidebar-user small {
+    display: block;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ---------- TOPBAR ---------- */
+
+.history-page ~ .main-footer {
+    margin-top: 20px;
+}
+
+.main-content .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 65px;
+
+    gap: 16px;
+    padding: 12px 24px;
+
+    box-sizing: border-box;
+}
+
+.main-content .topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    flex: 1;
+    min-width: 0;
+}
+
+.main-content .topbar-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    flex-shrink: 0;
+}
+
+.main-content .topbar .menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.main-content .breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 10px;
+
+    min-width: 0;
+
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.main-content .breadcrumb span {
+    flex-shrink: 0;
+}
+
+.main-content .breadcrumb i {
+    flex-shrink: 0;
+    font-size: 10px;
+}
+
+.main-content .breadcrumb strong {
+    min-width: 0;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.main-content .topbar-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    max-width: 200px;
+    min-width: 0;
+}
+
+.main-content .topbar-user img {
+    display: block;
+
+    width: 35px !important;
+    height: 35px !important;
+    min-width: 35px !important;
+
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.main-content .topbar-user span {
+    min-width: 0;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ---------- PAGE HEADING ---------- */
+
+.history-page .page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 24px;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.history-page .page-heading > div:first-child {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.history-page .page-heading h1 {
+    margin: 6px 0 8px;
+    line-height: 1.3;
+}
+
+.history-page .page-heading p {
+    max-width: 650px;
+}
+
+.history-page .heading-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+
+    flex: 0 0 auto;
+    gap: 10px;
+}
+
+.history-page .heading-actions button {
+    white-space: nowrap;
+}
+
+/* ---------- RESPONSIVE TABLET ---------- */
+
+@media (max-width: 900px) {
+
+    .main-content .topbar {
+        padding: 12px 18px;
+    }
+
+    .history-page .page-heading {
+        align-items: flex-start;
+    }
+
+    .history-page .heading-actions {
+        justify-content: flex-start;
+    }
+
+}
+
+/* ---------- RESPONSIVE MOBILE ---------- */
+
+@media (max-width: 768px) {
+
+    .main-content .topbar {
+        min-height: 60px;
+        padding: 10px 14px;
+        gap: 10px;
+    }
+
+    .main-content .topbar-left {
+        gap: 10px;
+    }
+
+    .main-content .topbar .menu-toggle {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+    }
+
+    .main-content .breadcrumb {
+        gap: 7px;
+        font-size: 12px;
+    }
+
+    .main-content .topbar-user {
+        max-width: 125px;
+        gap: 7px;
+    }
+
+    .main-content .topbar-user img {
+        width: 30px !important;
+        height: 30px !important;
+        min-width: 30px !important;
+    }
+
+    .main-content .topbar-user span {
+        font-size: 11px;
+    }
+
+    .history-page .page-heading {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+    }
+
+    .history-page .heading-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 100%;
+    }
+
+    .history-page .heading-actions button {
+        width: 100%;
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+}
+
+/* ---------- SMALL MOBILE ---------- */
+
+@media (max-width: 480px) {
+
+    #sidebar .sidebar-header {
+        min-height: 68px !important;
+        padding: 10px 12px !important;
+    }
+
+    #sidebar .brand img {
+        width: 36px !important;
+        height: 36px !important;
+        min-width: 36px !important;
+        max-width: 36px !important;
+        flex-basis: 36px !important;
+    }
+
+    #sidebar .brand-text h3 {
+        font-size: 12px !important;
+    }
+
+    #sidebar .brand-text span {
+        font-size: 9px !important;
+    }
+
+    #sidebar .close-sidebar {
+        width: 28px !important;
+        height: 28px !important;
+        min-width: 28px !important;
+        flex-basis: 28px !important;
+    }
+
+    .main-content .topbar-user {
+        max-width: 95px;
+    }
+
+    .main-content .breadcrumb span {
+        display: none;
+    }
+
+    .main-content .breadcrumb strong {
+        font-size: 11px;
+    }
+
+    .history-page .heading-actions {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =========================================
+   RIWAYAT - CLEAN LAYOUT FIX
+   Mempertahankan warna tema asli
+========================================= */
+
+/* SIDEBAR HEADER */
+#sidebar .sidebar-header {
+    min-height: 75px !important;
+    padding: 12px 16px !important;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+#sidebar .brand {
+    gap: 12px !important;
+}
+
+#sidebar .brand img {
+    width: 40px !important;
+    height: 40px !important;
+    min-width: 40px !important;
+    padding: 0 !important;
+    border-radius: 8px !important;
+    object-fit: contain !important;
+}
+
+#sidebar .brand-text h3 {
+    font-size: 14px !important;
+    letter-spacing: 0.3px;
+    line-height: 1.4 !important;
+}
+
+#sidebar .brand-text span {
+    font-size: 10px !important;
+    line-height: 1.5 !important;
+}
+
+/* SIDEBAR MENU */
+#sidebar .sidebar-menu {
+    padding-top: 12px;
+}
+
+#sidebar .menu-label {
+    margin: 16px 0 8px !important;
+    font-size: 10px !important;
+    letter-spacing: 1px;
+}
+
+#sidebar .nav-link {
+    margin: 4px 10px !important;
+    padding: 11px 13px !important;
+    width: calc(100% - 20px) !important;
+    gap: 12px !important;
+    border-radius: 8px !important;
+    transition: background 0.2s ease,
+                color 0.2s ease,
+                transform 0.2s ease !important;
+}
+
+#sidebar .nav-link i {
+    width: 20px !important;
+    min-width: 20px !important;
+    font-size: 15px;
+}
+
+#sidebar .nav-link:hover {
+    transform: translateX(2px);
+}
+
+/* SIDEBAR ADMIN */
+#sidebar .sidebar-footer {
+    padding: 12px 14px !important;
+    border-top: 1px solid rgba(0,0,0,0.06);
+}
+
+#sidebar .sidebar-user {
+    gap: 10px !important;
+}
+
+#sidebar .sidebar-user img {
+    width: 36px !important;
+    height: 36px !important;
+    min-width: 36px !important;
+}
+
+#sidebar .sidebar-user strong {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+#sidebar .sidebar-user small {
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+/* TOPBAR */
+.main-content .topbar {
+    min-height: 65px !important;
+    padding: 12px 24px !important;
+    gap: 16px !important;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    box-sizing: border-box;
+}
+
+.main-content .topbar-left {
+    gap: 12px !important;
+}
+
+.main-content .topbar .menu-toggle {
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    border-radius: 8px !important;
+}
+
+.main-content .breadcrumb {
+    gap: 9px !important;
+    font-size: 13px !important;
+}
+
+.main-content .topbar-user {
+    gap: 9px !important;
+    max-width: 180px;
+}
+
+.main-content .topbar-user img {
+    width: 34px !important;
+    height: 34px !important;
+    min-width: 34px !important;
+}
+
+.main-content .topbar-user span {
+    font-size: 12px !important;
+}
+
+/* PAGE HEADING */
+.history-page .page-heading {
+    gap: 20px !important;
+    margin-bottom: 24px !important;
+    padding-bottom: 18px;
+}
+
+.history-page .page-heading h1 {
+    font-size: 24px !important;
+    line-height: 1.35 !important;
+    margin: 0 0 6px !important;
+}
+
+.history-page .page-heading p {
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+}
+
+.history-page .heading-actions {
+    gap: 10px !important;
+}
+
+.history-page .heading-actions button {
+    min-height: 40px;
+    padding: 10px 14px !important;
+    border-radius: 8px !important;
+    font-size: 12px !important;
+    transition: all 0.2s ease;
+}
+
+.history-page .heading-actions button:hover {
+    transform: translateY(-1px);
+}
+
+/* MAIN CONTENT SPACING */
+.history-page {
+    min-width: 0;
+}
+
+.history-page .history-stats {
+    gap: 16px !important;
+    margin-bottom: 24px !important;
+}
+
+.history-page .history-panel {
+    border-radius: 12px !important;
+    overflow: hidden;
+}
+
+/* TABLE */
+.history-page .history-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.history-page .history-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .main-content .topbar {
+        padding: 12px 18px !important;
+    }
+
+    .history-page .page-heading {
+        align-items: flex-start !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-content .topbar {
+        min-height: 60px !important;
+        padding: 10px 14px !important;
+    }
+
+    .history-page .page-heading {
+        flex-direction: column !important;
+        gap: 14px !important;
+        padding-bottom: 8px;
+        border-bottom: none;
+    }
+
+    .history-page .heading-actions {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+    }
+
+    .history-page .heading-actions button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    #sidebar .sidebar-header {
+        min-height: 68px !important;
+        padding: 10px 12px !important;
+    }
+
+    #sidebar .brand img {
+        width: 36px !important;
+        height: 36px !important;
+        min-width: 36px !important;
+    }
+
+    .main-content .topbar-user {
+        max-width: 95px;
+    }
+
+    .main-content .breadcrumb span {
+        display: none;
+    }
+
+    .history-page .heading-actions {
+        grid-template-columns: 1fr !important;
+    }
+
+    .history-page .page-heading h1 {
+        font-size: 21px !important;
+    }
+}

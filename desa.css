@@ -1,0 +1,424 @@
+/* ==========================================
+   VARIABEL WARNA & RESET DASAR
+========================================== */
+:root {
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --danger: #ef4444;
+  --danger-bg: #fef2f2;
+  --warning-bg: #fef3c7;
+  --warning-text: #d97706;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 24px 16px;
+  line-height: 1.5;
+}
+
+/* Pembungkus Utama agar Rapi di Tengah */
+header,
+main,
+section {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ==========================================
+   HEADER & ROLE SWITCHER
+========================================== */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.brand-title h2 {
+  margin: 0;
+  font-size: 22px;
+  color: var(--text);
+}
+
+.brand-title p {
+  margin: 2px 0 0 0;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.role-badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--surface);
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ==========================================
+   TOMBOL (BUTTONS)
+========================================== */
+.btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #f1f5f9;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+  border-color: var(--primary-hover);
+}
+
+.btn-danger {
+  color: var(--danger);
+  border-color: #fecaca;
+  background: var(--surface);
+}
+
+.btn-danger:hover {
+  background: var(--danger-bg);
+}
+
+/* ==========================================
+   SUMMARY CARDS
+========================================== */
+.summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.summary-card {
+  background: var(--surface);
+  padding: 16px 20px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.summary-card span {
+  display: block;
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.summary-card strong {
+  font-size: 28px;
+  color: var(--primary);
+}
+
+/* ==========================================
+   TOOLBAR, SEARCH & QUICK ACTIONS
+========================================== */
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.toolbar input[type="search"] {
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  width: 100%;
+  max-width: 300px;
+  font-size: 14px;
+  background: var(--surface);
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.toolbar input[type="search"]:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.toolbar-right,
+.admin-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#resultLabel {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* ==========================================
+   BREADCRUMB NAVIGASI
+========================================== */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  font-size: 15px;
+  flex-wrap: wrap;
+}
+
+.breadcrumb button {
+  background: none;
+  border: none;
+  color: var(--primary);
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0;
+  font-size: 15px;
+}
+
+.breadcrumb button:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================
+   LIST CONTAINER & ITEMS (<article>)
+========================================== */
+.list-container {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.15s ease;
+  gap: 16px;
+}
+
+.list-item:last-child {
+  border-bottom: none;
+}
+
+.list-item:hover {
+  background-color: #f8fafc;
+}
+
+.item-main {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  flex: 1;
+  min-width: 0;
+}
+
+.item-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  background: #eff6ff;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+/* Warna Ikon Khusus Arsip Lama & File */
+.list-item[data-folder-category="lama"] .item-icon {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.list-item[data-file-item="true"] .item-icon {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.item-info {
+  min-width: 0;
+}
+
+.item-info h3 {
+  margin: 0 0 2px 0;
+  font-size: 16px;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.item-main:hover .item-info h3 {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.item-info p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.item-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   MODAL (<dialog>) & FORM
+========================================== */
+dialog.modal {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  width: calc(100% - 32px);
+  max-width: 480px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+}
+
+dialog.modal::backdrop {
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(2px);
+}
+
+dialog.modal h3 {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+}
+
+/* Pengaturan jarak antar label dan input di dalam form modal */
+#itemForm label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 14px;
+  margin-bottom: 6px;
+}
+
+#itemForm input[type="text"],
+#itemForm input[type="file"],
+#itemForm select {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 14px;
+  background: var(--surface);
+  color: var(--text);
+}
+
+#itemForm input[type="text"]:focus,
+#itemForm select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+#previewContainer {
+  background: #f1f5f9;
+  padding: 24px;
+  border-radius: 8px;
+  text-align: center;
+  margin: 16px 0;
+  color: var(--text-muted);
+  font-size: 14px;
+  border: 1px dashed var(--border);
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+/* ==========================================
+   UTILITY & VISIBILITY (ADMIN VS PENGUNJUNG)
+========================================== */
+.hidden {
+  display: none !important;
+}
+
+/* Sembunyikan elemen admin secara default */
+.admin-only {
+  display: none !important;
+}
+
+/* Tampilkan elemen admin saat <body> memiliki class "is-admin" */
+body.is-admin .admin-only {
+  display: inline-flex !important;
+}
+
+/* ==========================================
+   RESPONSIVE MOBILE
+========================================== */
+@media (max-width: 640px) {
+  .toolbar input[type="search"] {
+    max-width: 100%;
+  }
+
+  .toolbar-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .list-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .item-actions {
+    width: 100%;
+    justify-content: flex-end;
+    padding-top: 10px;
+    border-top: 1px dashed var(--border);
+  }
+}

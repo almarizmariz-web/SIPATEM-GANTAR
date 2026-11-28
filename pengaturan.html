@@ -1,0 +1,457 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pengaturan | Arsip Tapem</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pengaturan.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <img src="bg.png" width="100%" height="100%">
+            </div>
+
+            <div class="brand-text">
+                <h2>ARSIP TAPEM</h2>
+                <span>Digital Archive System</span>
+            </div>
+
+            <button class="close-sidebar" id="closeSidebar">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="sidebar-label">MENU UTAMA</div>
+
+        <nav class="navigation">
+
+            <a href="index.html" class="nav-link" data-page="dashboard">
+                <i class="fa-solid fa-house"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="desa.html" class="nav-link" data-page="desa">
+                <i class="fa-solid fa-folder"></i>
+                <span>Arsip Desa</span>
+            </a>
+
+            <a href="dokumen.html" class="nav-link">
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Seluruh Dokumen</span>
+            </a>
+
+            
+
+            <a href="qr.html" class="nav-link" data-page="qr">
+                <i class="fa-solid fa-qrcode"></i>
+                <span>QR Code Center</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-label">LAINNYA</div>
+
+        <nav class="navigation">
+
+        
+
+            <a href="pengaturan.html" class="nav-link active" data-page="pengaturan">
+                <i class="fa-solid fa-gear"></i>
+                <span>Pengaturan</span>
+            </a>
+
+        </nav>
+
+        <!-- SIDEBAR FOOTER -->
+        <div class="sidebar-footer">
+
+            <div class="admin-card">
+                <div class="admin-avatar">KT</div>
+
+                <div class="admin-info">
+                    <strong id="sidebarAdminName">Kasi Tapem</strong>
+                    <span>Administrator</span>
+                </div>
+
+                <i class="fa-solid fa-ellipsis"></i>
+            </div>
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+                Prototype Sistem
+            </div>
+
+        </div>
+
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="breadcrumb">
+                    <span>Tapem</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                    <strong>Pengaturan</strong>
+                </div>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="top-admin">
+                    <div class="top-admin-avatar">
+                        <img src="bg.png" width="100%" height="100%">
+                    </div>
+
+                    <div class="top-admin-text">
+                        <strong id="topAdminName">Kasi Tapem</strong>
+                        <span>Admin Utama</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- CONTENT -->
+        <section class="page-container settings-page">
+
+            <!-- HEADING -->
+            <div class="welcome-section">
+
+                <div>
+                    <span class="eyebrow">
+                        <i class="fa-solid fa-sliders"></i>
+                        SYSTEM CONFIGURATION
+                    </span>
+
+                    <h1>Pengaturan</h1>
+
+                    <p>
+                        Kelola profil administrator, identitas sistem,
+                        preferensi tampilan, dan penyimpanan.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- SETTINGS NOTICE -->
+            <div class="settings-notice">
+                <div class="notice-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <div>
+                    <strong>Pengaturan perangkat</strong>
+                    <p>
+                        Pengaturan pada halaman ini disimpan di browser
+                        yang sedang digunakan dan tidak otomatis tersinkron
+                        ke perangkat lain.
+                    </p>
+                </div>
+            </div>
+
+            <!-- SETTINGS GRID -->
+            <div class="settings-grid">
+
+                <!-- PROFILE -->
+                <div class="panel settings-panel">
+
+                    <div class="settings-panel-header">
+                        <div class="settings-icon icon-blue">
+                            <i class="fa-solid fa-user-gear"></i>
+                        </div>
+
+                        <div>
+                            <h3>Profil Administrator</h3>
+                            <p>Informasi pengelola sistem</p>
+                        </div>
+                    </div>
+
+                    <div class="settings-form">
+
+                        <label for="adminName">Nama Administrator</label>
+                        <input type="text" id="adminName"
+                            placeholder="Nama administrator">
+
+                        <label for="adminPosition">Jabatan</label>
+                        <input type="text" id="adminPosition"
+                            placeholder="Contoh: Kasi Tapem">
+
+                        <label for="adminEmail">Email</label>
+                        <input type="email" id="adminEmail"
+                            placeholder="email@instansi.go.id">
+
+                    </div>
+
+                </div>
+
+                <!-- SYSTEM IDENTITY -->
+                <div class="panel settings-panel">
+
+                    <div class="settings-panel-header">
+                        <div class="settings-icon icon-purple">
+                            <i class="fa-solid fa-building"></i>
+                        </div>
+
+                        <div>
+                            <h3>Identitas Sistem</h3>
+                            <p>Informasi aplikasi arsip</p>
+                        </div>
+                    </div>
+
+                    <div class="settings-form">
+
+                        <label for="systemName">Nama Sistem</label>
+                        <input type="text" id="systemName"
+                            placeholder="Nama sistem">
+
+                        <label for="systemDescription">Deskripsi Sistem</label>
+                        <textarea id="systemDescription" rows="3"
+                            placeholder="Deskripsi aplikasi"></textarea>
+
+                        <label for="systemVersion">Versi Sistem</label>
+                        <input type="text" id="systemVersion"
+                            placeholder="Contoh: Prototype V1">
+
+                    </div>
+
+                </div>
+
+                <!-- DISPLAY -->
+                <div class="panel settings-panel">
+
+                    <div class="settings-panel-header">
+                        <div class="settings-icon icon-orange">
+                            <i class="fa-solid fa-display"></i>
+                        </div>
+
+                        <div>
+                            <h3>Preferensi Tampilan</h3>
+                            <p>Sesuaikan tampilan aplikasi</p>
+                        </div>
+                    </div>
+
+                    <div class="settings-form">
+
+                        <label for="themeSelect">Tema Tampilan</label>
+                        <select id="themeSelect">
+                            <option value="light">Terang</option>
+                            <option value="dark">Gelap</option>
+                        </select>
+
+                        <label for="fontSizeSelect">Ukuran Teks</label>
+                        <select id="fontSizeSelect">
+                            <option value="small">Kecil</option>
+                            <option value="medium">Normal</option>
+                            <option value="large">Besar</option>
+                        </select>
+
+                        <div class="settings-toggle-row">
+                            <div>
+                                <strong>Animasi antarmuka</strong>
+                                <span>Aktifkan efek transisi</span>
+                            </div>
+
+                            <label class="switch">
+                                <input type="checkbox" id="animationToggle">
+                                <span class="switch-slider"></span>
+                            </label>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- DOCUMENT SETTINGS -->
+                <div class="panel settings-panel">
+
+                    <div class="settings-panel-header">
+                        <div class="settings-icon icon-green">
+                            <i class="fa-solid fa-file-circle-check"></i>
+                        </div>
+
+                        <div>
+                            <h3>Pengaturan Dokumen</h3>
+                            <p>Preferensi pengelolaan arsip</p>
+                        </div>
+                    </div>
+
+                    <div class="settings-form">
+
+                        <label for="pageSize">Jumlah data per halaman</label>
+                        <select id="pageSize">
+                            <option value="10">10 Data</option>
+                            <option value="25">25 Data</option>
+                            <option value="50">50 Data</option>
+                            <option value="100">100 Data</option>
+                        </select>
+
+                        <label for="fileNaming">Format penamaan dokumen</label>
+                        <select id="fileNaming">
+                            <option value="original">Nama file asli</option>
+                            <option value="date">Tanggal_NamaFile</option>
+                            <option value="village">Desa_Tanggal_NamaFile</option>
+                        </select>
+
+                        <div class="settings-toggle-row">
+                            <div>
+                                <strong>Konfirmasi sebelum reset</strong>
+                                <span>Tampilkan konfirmasi tindakan</span>
+                            </div>
+
+                            <label class="switch">
+                                <input type="checkbox" id="confirmToggle">
+                                <span class="switch-slider"></span>
+                            </label>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- STORAGE -->
+                <div class="panel settings-panel storage-panel">
+
+                    <div class="settings-panel-header">
+                        <div class="settings-icon icon-blue">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+
+                        <div>
+                            <h3>Penyimpanan Browser</h3>
+                            <p>Status data lokal aplikasi</p>
+                        </div>
+                    </div>
+
+                    <div class="storage-info">
+
+                        <div class="storage-item">
+                            <span>Status penyimpanan</span>
+                            <strong id="storageStatus">Memeriksa...</strong>
+                        </div>
+
+                        <div class="storage-item">
+                            <span>Estimasi penggunaan</span>
+                            <strong id="storageUsage">Menghitung...</strong>
+                        </div>
+
+                        <div class="storage-item">
+                            <span>Platform</span>
+                            <strong>Browser / Local</strong>
+                        </div>
+
+                    </div>
+
+                    <button class="settings-secondary-btn" id="refreshStorage" type="button">
+                        <i class="fa-solid fa-rotate"></i>
+                        Periksa penyimpanan
+                    </button>
+
+                </div>
+
+                <!-- BACKUP -->
+                <div class="panel settings-panel backup-panel">
+
+                    <div class="settings-panel-header">
+                        <div class="settings-icon icon-purple">
+                            <i class="fa-solid fa-cloud-arrow-down"></i>
+                        </div>
+
+                        <div>
+                            <h3>Backup Pengaturan</h3>
+                            <p>Ekspor atau pulihkan konfigurasi</p>
+                        </div>
+                    </div>
+
+                    <div class="backup-description">
+                        Backup digunakan untuk menyimpan konfigurasi
+                        pengaturan dan memulihkannya kembali jika diperlukan.
+                    </div>
+
+                    <div class="backup-actions">
+
+                        <button class="settings-secondary-btn"
+                            id="exportSettings" type="button">
+                            <i class="fa-solid fa-download"></i>
+                            Export Backup
+                        </button>
+
+                        <button class="settings-secondary-btn"
+                            id="importSettings" type="button">
+                            <i class="fa-solid fa-upload"></i>
+                            Import Backup
+                        </button>
+
+                        <input type="file" id="importFile"
+                            accept=".json,application/json" hidden>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- SAVE BAR -->
+            <div class="settings-save-bar">
+
+                <span id="saveMessage">
+                    Pengaturan belum diubah
+                </span>
+
+                <div class="settings-save-actions">
+                    <button class="settings-reset-btn" id="resetSettings" type="button">
+                        <i class="fa-solid fa-rotate-left"></i>
+                        Reset
+                    </button>
+
+                    <button class="settings-save-btn" id="saveSettings" type="button">
+                        <i class="fa-solid fa-floppy-disk"></i>
+                        Simpan Pengaturan
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- FOOTER -->
+            <footer class="page-footer">
+                <span>
+                    Arsip Digital Tapem &copy;
+                    <span id="year"></span>
+                </span>
+
+                <span id="footerVersion">Prototype V1</span>
+            </footer>
+
+        </section>
+
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/pengaturan.js"></script>
+
+</body>
+</html>

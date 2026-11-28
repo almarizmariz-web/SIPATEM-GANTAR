@@ -1,0 +1,405 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Arsip Desa | Arsip Digital Tapem</title>
+
+  <link rel="stylesheet" href="desa.css">
+</head>
+<body id="desa">
+
+  <!-- TOPBAR -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon">AT</div>
+      <div>
+        <h1>ARSIP DIGITAL TAPEM</h1>
+        <small>Administrasi Tata Pemerintahan</small>
+      </div>
+    </div>
+
+    <a href="index.html" class="back-link" ><button class="btn btn-primary">← Dashboard</button> </a>
+  </header>
+
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- PAGE HEADING -->
+    <section class="page-heading" id="pageHeading">
+      <div>
+        <span class="eyebrow">MANAJEMEN ARSIP</span>
+        <h2>Arsip Desa</h2>
+        <p>
+          Kelola, simpan, dan telusuri dokumen administrasi
+          pemerintahan desa secara terstruktur.
+        </p>
+      </div>
+    </section>
+
+
+    <!-- SUMMARY -->
+    <section class="summary" id="villageSummary">
+
+      <div class="summary-card">
+        <span>Total Desa</span>
+        <strong id="totalVillages">7</strong>
+      </div>
+
+      <div class="summary-card">
+        <span>Total Dokumen</span>
+        <strong id="totalDocuments">0</strong>
+      </div>
+
+    </section>
+
+
+    <!-- SEARCH -->
+    <section class="toolbar" id="villageToolbar">
+
+      <input
+        type="search"
+        id="searchVillage"
+        placeholder="Cari nama desa..."
+        autocomplete="off"
+      >
+
+      <span id="resultLabel">7 desa tersedia</span>
+
+    </section>
+
+
+    <!-- =========================
+         DAFTAR 7 DESA
+    ========================== -->
+   <main id="villageListView">
+  <!-- SEARCH & TOOLBAR -->
+  
+  <!-- LIST DESA -->
+  <section id="villageList" class="list-container">
+    
+    <!-- 1. MEKARWARU -->
+    <div class="list-item" data-village-id="mekarwaru" data-village-name="Mekarwaru">
+      
+       <a href="desa/mekarwaru.html" class="item-main village-link">
+        <div class="item-icon">📁</div>
+        <div class="item-info">
+          <h3>Desa Mekarwaru</h3>
+          <p>2 Folder Arsip (Lama & Terbaru)</p>
+        </div>
+        </a>
+        <a href="desa/mekarwaru.html" class="btn btn-primary">
+          Buka
+        </a>
+      
+    </div>
+
+<!-- 2. BANTARWARU -->
+<div class="list-item" data-village-id="Bantarwaru" data-village-name="Bantarwaru">
+
+  <a href="../SIPATEM/desa/bantarwaru.html" class="item-main village-link">
+    <div class="item-icon">📁</div>
+    <div class="item-info">
+      <h3>Desa Bantarwaru</h3>
+      <p>2 Folder Arsip (Lama & Terbaru)</p>
+    </div>
+  </a>
+
+
+    <a href="../SIPATEM/desa/bantarwaru.html" class="btn btn-primary">
+      Buka
+    </a>
+  </div>
+
+</div>
+    <!-- 3. GANTAR -->
+   <div class="list-item" data-village-id="bantarwaru">
+
+  <a href="../SIPATEM/desa/gantar.html" class="item-main village-link" data-village-name="Gantar">
+    <div class="item-icon">📁</div>
+    <div class="item-info">
+      <h3>Desa Gantar</h3>
+      <p>2 Folder Arsip (Lama & Terbaru)</p>
+    </div>
+  </a>
+
+
+    <a href="../SIPATEM/desa/gantar.html" class="btn btn-primary">
+      Buka
+    </a>
+  </div>
+
+</div>
+
+    <!-- 4. MEKARJAYA -->
+    <div class="list-item" data-village-id="mekarjaya" data-village-name="Mekarjaya">
+
+  <a href="../SIPATEM/desa/mekarjaya.html" class="item-main village-link">
+    <div class="item-icon">📁</div>
+    <div class="item-info">
+      <h3>Desa Mekarjaya</h3>
+      <p>2 Folder Arsip (Lama & Terbaru)</p>
+    </div>
+  </a>
+
+
+    <a href="../SIPATEM/desa/mekarjaya.html" class="btn btn-primary">
+      Buka
+    </a>
+  </div>
+
+</div>
+
+    <!-- 5. SITURAJA -->
+    <div class="list-item" data-village-id="situraja" data-village-name="Situraja">
+      <a href="../SIPATEM/desa/situraja.html" class="item-main village-link">
+        <div class="item-icon">📁</div>
+        <div class="item-info">
+          <h3>Desa Situraja</h3>
+          <p>2 Folder Arsip (Lama & Terbaru)</p>
+        </div>
+      </a>
+      <a href="../SIPATEM/desa/situraja.html" class="btn btn-primary">
+        Buka
+      </a>
+    </div>
+    <!-- 6. SANCA -->
+    <div class="list-item" data-village-id="sanca" data-village-name="Sanca">
+
+  <a href="../SIPATEM/desa/sanca.html" class="item-main village-link">
+    <div class="item-icon">📁</div>
+    <div class="item-info">
+      <h3>Desa Sanca</h3>
+      <p>2 Folder Arsip (Lama & Terbaru)</p>
+    </div>
+  </a>
+
+
+    <a href="../SIPATEM/desa/sanca.html" class="btn btn-primary">
+      Buka
+    </a>
+  </div>
+
+</div>
+
+    <!-- 7. BALERAJA -->
+   <div class="list-item" data-village-id="baleraja" data-village-name="Baleraja">
+    <a href="../SIPATEM/desa/baleraja.html" class="item-main village-link">
+      <div class="item-icon">📁</div>
+      <div class="item-info">
+        <h3>Desa Baleraja</h3>
+        <p>2 Folder Arsip (Lama & Terbaru)</p>
+      </div>
+    </a>
+    <a href="../SIPATEM/desa/baleraja.html" class="btn btn-primary">
+      Buka
+    </a>
+   </div>
+  </section>
+</main>
+
+    <!-- EMPTY SEARCH -->
+    <div id="emptyState" class="empty-state hidden">
+      <h3>Desa tidak ditemukan</h3>
+      <p>Coba gunakan kata kunci pencarian yang lain.</p>
+    </div>
+
+
+    <!-- DETAIL FOLDER -->
+    <section id="detailPanel" class="detail-panel hidden">
+
+      <div class="detail-header">
+        <button
+          type="button"
+          id="closeDetailBtn"
+          class="btn-secondary"
+        >
+          ← Kembali ke daftar desa
+        </button>
+      </div>
+
+      <div id="detailContent"></div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =========================
+       MODAL TAMBAH / EDIT DOKUMEN
+  ========================== -->
+  <div class="modal-overlay hidden" id="documentModal">
+
+    <div class="modal document-modal">
+
+      <div class="modal-header">
+        <h3 id="documentModalTitle">Tambah Dokumen</h3>
+
+        <button
+          type="button"
+          id="closeDocumentModal"
+          class="close-btn"
+          aria-label="Tutup modal"
+        >
+          ×
+        </button>
+      </div>
+
+
+      <form id="documentForm">
+
+        <input type="hidden" id="documentId">
+
+
+        <!-- NAMA DOKUMEN -->
+        <label for="documentTitle">Nama Dokumen *</label>
+
+        <input
+          type="text"
+          id="documentTitle"
+          required
+          maxlength="200"
+          placeholder="Nama surat atau dokumen"
+        >
+
+
+        <!-- NOMOR SURAT -->
+        <label for="documentNumber">Nomor Surat</label>
+
+        <input
+          type="text"
+          id="documentNumber"
+          maxlength="150"
+          placeholder="Nomor surat"
+        >
+
+
+        <!-- KATEGORI -->
+        <label for="documentCategory">Kategori Arsip *</label>
+
+        <select id="documentCategory" required>
+
+          <option value="">-- Pilih Kategori --</option>
+
+          <option value="Surat Keputusan">Surat Keputusan</option>
+          <option value="Produk Hukum Daerah">Produk Hukum Daerah</option>
+          <option value="Kerja Sama">Kerja Sama</option>
+          <option value="Batas Wilayah">Batas Wilayah</option>
+          <option value="Laporan Pemerintahan">Laporan Pemerintahan</option>
+          <option value="SPM">SPM</option>
+          <option value="Administrasi Desa">Administrasi Desa</option>
+          <option value="Surat Masuk">Surat Masuk</option>
+          <option value="Surat Keluar">Surat Keluar</option>
+          <option value="Undangan">Undangan</option>
+          <option value="Lainnya">Lainnya</option>
+
+        </select>
+
+
+        <!-- TANGGAL -->
+        <label for="documentDate">Tanggal Surat *</label>
+
+        <input
+          type="date"
+          id="documentDate"
+          required
+        >
+
+
+        <!-- KETERANGAN -->
+        <label for="documentDescription">Keterangan</label>
+
+        <textarea
+          id="documentDescription"
+          rows="3"
+          maxlength="1000"
+          placeholder="Keterangan tambahan..."
+        ></textarea>
+
+
+        <!-- FILE PDF -->
+        <label for="documentFile">
+          File Dokumen (PDF)
+          <span id="fileRequiredMark">*</span>
+        </label>
+
+        <input
+          type="file"
+          id="documentFile"
+          accept=".pdf,application/pdf"
+        >
+
+        <small id="fileHelp">
+          Format PDF, maksimal 15 MB.
+        </small>
+
+
+        <!-- ACTION BUTTONS -->
+        <div class="modal-actions">
+
+          <button
+            type="button"
+            class="btn-secondary"
+            id="cancelDocumentBtn"
+          >
+            Batal
+          </button>
+
+          <button
+            type="submit"
+            class="btn-primary"
+            id="saveDocumentBtn"
+          >
+            Simpan Dokumen
+          </button>
+
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+
+
+  <!-- =========================
+       MODAL PREVIEW PDF
+  ========================== -->
+  <div class="modal-overlay hidden" id="previewModal">
+
+    <div class="modal preview-modal">
+
+      <div class="modal-header">
+
+        <h3 id="previewTitle">Preview Dokumen</h3>
+
+        <button
+          type="button"
+          id="closePreviewBtn"
+          class="close-btn"
+          aria-label="Tutup preview"
+        >
+          ×
+        </button>
+
+      </div>
+
+      <div id="previewBody" class="preview-body"></div>
+
+    </div>
+
+  </div>
+
+
+  <!-- TOAST -->
+  <div id="toast" class="toast"></div>
+
+
+  <!-- JAVASCRIPT -->
+  <script src="desa.js"></script>
+
+</body>
+</html>
